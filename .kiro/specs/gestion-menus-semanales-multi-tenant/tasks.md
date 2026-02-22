@@ -6,7 +6,7 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
 
 ## Tasks
 
-- [ ] 1. Setup project structure and core infrastructure
+- [X] 1. Setup project structure and core infrastructure
   - Create .NET solution with hexagonal architecture layers (Domain, Application, Infrastructure, WebAPI)
   - Create Next.js 14+ project with App Router and TypeScript
   - Configure Supabase connection and authentication
