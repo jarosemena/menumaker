@@ -1,0 +1,11 @@
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\bin\Debug\net8.0\MenuSemanal.Domain.deps.json
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\bin\Debug\net8.0\MenuSemanal.Domain.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\bin\Debug\net8.0\MenuSemanal.Domain.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\MenuSemanal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\MenuSemanal.Domain.AssemblyInfoInputs.cache
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\MenuSemanal.Domain.AssemblyInfo.cs
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\MenuSemanal.Domain.csproj.CoreCompileInputs.cache
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\MenuSemanal.Domain.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\refint\MenuSemanal.Domain.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\MenuSemanal.Domain.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\ref\MenuSemanal.Domain.dll

@@ -1,0 +1,6 @@
+@MenuSemanal.WebAPI_HostAddress = http://localhost:5078
+
+GET {{MenuSemanal.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,15 @@
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\bin\Debug\net8.0\MenuSemanal.Application.deps.json
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\bin\Debug\net8.0\MenuSemanal.Application.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\bin\Debug\net8.0\MenuSemanal.Application.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\bin\Debug\net8.0\MenuSemanal.Domain.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\bin\Debug\net8.0\MenuSemanal.Domain.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.csproj.AssemblyReference.cache
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.AssemblyInfoInputs.cache
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.AssemblyInfo.cs
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.csproj.CoreCompileInputs.cache
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSema.2138C944.Up2Date
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\refint\MenuSemanal.Application.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\ref\MenuSemanal.Application.dll

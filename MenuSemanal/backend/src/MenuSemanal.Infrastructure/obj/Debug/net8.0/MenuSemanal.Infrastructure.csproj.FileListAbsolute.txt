@@ -1,0 +1,17 @@
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\bin\Debug\net8.0\MenuSemanal.Infrastructure.deps.json
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\bin\Debug\net8.0\MenuSemanal.Infrastructure.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\bin\Debug\net8.0\MenuSemanal.Infrastructure.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\bin\Debug\net8.0\MenuSemanal.Application.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\bin\Debug\net8.0\MenuSemanal.Domain.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\bin\Debug\net8.0\MenuSemanal.Domain.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\bin\Debug\net8.0\MenuSemanal.Application.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.csproj.AssemblyReference.cache
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.AssemblyInfoInputs.cache
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.AssemblyInfo.cs
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.csproj.CoreCompileInputs.cache
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSema.1F644397.Up2Date
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\refint\MenuSemanal.Infrastructure.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.pdb
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\ref\MenuSemanal.Infrastructure.dll
