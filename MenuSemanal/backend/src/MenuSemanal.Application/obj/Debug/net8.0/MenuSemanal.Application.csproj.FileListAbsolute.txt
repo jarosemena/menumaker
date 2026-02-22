@@ -13,3 +13,4 @@ D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\refint\MenuSemanal.Application.dll
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.pdb
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\ref\MenuSemanal.Application.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Application\obj\Debug\net8.0\MenuSemanal.Application.sourcelink.json

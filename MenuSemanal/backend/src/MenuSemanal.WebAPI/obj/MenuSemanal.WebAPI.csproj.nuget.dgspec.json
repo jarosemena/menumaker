@@ -138,14 +138,14 @@
         }
       }
     },
-    "d:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj": {
+    "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj",
+        "projectUniqueName": "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj",
         "projectName": "MenuSemanal.Infrastructure",
-        "projectPath": "d:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj",
+        "projectPath": "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\Jair\\.nuget\\packages\\",
-        "outputPath": "d:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\obj\\",
+        "outputPath": "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -248,8 +248,8 @@
               "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Application\\MenuSemanal.Application.csproj": {
                 "projectPath": "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Application\\MenuSemanal.Application.csproj"
               },
-              "d:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj": {
-                "projectPath": "d:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj"
+              "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj": {
+                "projectPath": "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj"
               }
             }
           }

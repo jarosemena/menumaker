@@ -15,3 +15,4 @@ D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\refint\MenuSemanal.Infrastructure.dll
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.pdb
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\ref\MenuSemanal.Infrastructure.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Infrastructure\obj\Debug\net8.0\MenuSemanal.Infrastructure.sourcelink.json

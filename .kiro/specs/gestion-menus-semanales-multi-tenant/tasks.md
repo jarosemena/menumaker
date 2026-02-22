@@ -14,7 +14,7 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
   - _Requirements: 29.1, 29.2, 29.3_
 
 - [ ] 2. Implement Domain Layer - Core Entities and Value Objects
-  - [ ] 2.1 Create value objects (Email, Slug, TenantRole, NotificationChannel, DayOfWeek)
+  - [X] 2.1 Create value objects (Email, Slug, TenantRole, NotificationChannel, DayOfWeek)
     - Implement Email value object with validation
     - Implement Slug value object with alphanumeric and hyphen validation
     - Implement TenantRole enum (owner, member, viewer)

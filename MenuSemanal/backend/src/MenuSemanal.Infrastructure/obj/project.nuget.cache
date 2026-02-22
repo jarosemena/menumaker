@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "bV06twyoA+c=",
+  "dgSpecHash": "DV2SVYawVLk=",
   "success": true,
-  "projectFilePath": "d:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj",
+  "projectFilePath": "D:\\users\\Jair\\Documentos\\Proyectos\\menumaker\\MenuSemanal\\backend\\src\\MenuSemanal.Infrastructure\\MenuSemanal.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Jair\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
     "C:\\Users\\Jair\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
