@@ -54,3 +54,9 @@ D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\obj\Debug\net8.0\MenuSemanal.WebAPI.pdb
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\obj\Debug\net8.0\MenuSemanal.WebAPI.genruntimeconfig.cache
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\obj\Debug\net8.0\ref\MenuSemanal.WebAPI.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\obj\Debug\net8.0\MenuSemanal.WebAPI.sourcelink.json
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\bin\Debug\net8.0\MediatR.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\bin\Debug\net8.0\MediatR.Contracts.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.WebAPI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll

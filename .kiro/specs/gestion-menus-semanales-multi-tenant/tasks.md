@@ -6,7 +6,7 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
 
 ## Tasks
 
-- [ ] 1. Setup project structure and core infrastructure
+- [X] 1. Setup project structure and core infrastructure
   - Create .NET solution with hexagonal architecture layers (Domain, Application, Infrastructure, WebAPI)
   - Create Next.js 14+ project with App Router and TypeScript
   - Configure Supabase connection and authentication
@@ -14,7 +14,7 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
   - _Requirements: 29.1, 29.2, 29.3_
 
 - [ ] 2. Implement Domain Layer - Core Entities and Value Objects
-  - [ ] 2.1 Create value objects (Email, Slug, TenantRole, NotificationChannel, DayOfWeek)
+  - [X] 2.1 Create value objects (Email, Slug, TenantRole, NotificationChannel, DayOfWeek)
     - Implement Email value object with validation
     - Implement Slug value object with alphanumeric and hyphen validation
     - Implement TenantRole enum (owner, member, viewer)
@@ -96,6 +96,13 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Implement NotificationConfig entity with Id, UserId, TenantId, Type, DayOfWeek, TimeOfDay, Channels, IsActive
     - Add Activate, Deactivate, Update methods
     - _Requirements: 18.1, 18.2, 18.3, 18.4, 18.9, 18.10, 19.1, 19.2, 19.3, 19.4, 19.11, 19.12_
+  - [ ] 2.15 Create MenuRule entity with rule system
+    - Implement MenuRule entity with Id, TenantId, Name, Type, IsActive, Configuration, Priority, CreatedAt
+    - Implement MenuRuleType enum with all rule types (NoRepeatRecipeInWeek, NoRepeatRecipeFromPreviousWeek, NoRepeatRecipeInDays, CopyMealBetweenDays, RepeatMealPattern, FreeDayRule, FreeMealRule, RequiredMealType, ForbiddenMealType, MinimumVariety, MaximumRepetitions)
+    - Add Activate, Deactivate, UpdateConfiguration, UpdatePriority methods
+    - Add JSON configuration validation per rule type
+    - Add configuration examples documentation
+    - _Requirements: Menu rule system_
 
 - [ ] 3. Implement Domain Layer - Repository Interfaces
   - [ ] 3.1 Define repository interfaces for all entities
@@ -108,6 +115,8 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Create IInvitationRepository with GetByToken, GetPendingByTenant, Add, Update
     - Create IMenuScheduleRepository with GetById, GetActiveSchedules, GetByTenant, Add, Update, Delete
     - Create INotificationConfigRepository with GetByUserAndTenant, GetActiveConfigsForTime, Add, Update, Delete
+    - Create IMenuRuleRepository with GetActiveRulesByTenant, GetById, GetByType, GetByPriorityOrder, Add, Update, Delete
+    - Create IMenuValidationService with ValidateWeekMenu, CheckRules, SuggestRecipesForSlot
     - _Requirements: 9.1, 9.2, 13.1, 13.5, 16.2, 16.3, 17.13, 23.1_
 
 - [ ] 4. Implement Application Layer - DTOs and Commands/Queries
@@ -118,6 +127,7 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Create TenantDto with UserRole
     - Create RecipeSearchCriteria with MealType, AIRecipeSuggestion, AIRecipeResult
     - Create MenuNotificationData, ShoppingListNotificationData
+    - Create MenuRuleDto, MenuValidationResultDto, MenuRuleViolationDto, RecipeSuggestionDto
     - _Requirements: All requirements - data transfer_
 
   - [ ] 4.2 Create authentication commands and queries
@@ -247,12 +257,32 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Create SaveAIRecipesCommand with recipes (including mealTypes), tenantId
     - Create SaveAIRecipesCommandHandler with mealTypes validation
     - _Requirements: 20.3, 20.5, 20.6, 20.12, 20.13, 20.14, 21.1, 21.2, 21.3, 21.4, 21.5, 21.6, 21.7, 21.8, 21.9, 21.10, 21.11, 21.12, 21.13, 21.14, 21.15, 21.16, 21.17, 21.18_
-
+  - [ ] 4.17 Create menu rule management commands and queries
+    - Create GetMenuRulesQuery with tenantId
+    - Create GetMenuRuleByIdQuery with ruleId, tenantId
+    - Create CreateMenuRuleCommand with name, type, configuration, priority, tenantId
+    - Create CreateMenuRuleCommandHandler with configuration validation
+    - Create UpdateMenuRuleCommand with ruleId, name, configuration, priority, tenantId
+    - Create UpdateMenuRuleCommandHandler with validation
+    - Create DeleteMenuRuleCommand with ruleId, tenantId
+    - Create ActivateMenuRuleCommand with ruleId, tenantId
+    - Create DeactivateMenuRuleCommand with ruleId, tenantId
+    - Create ValidateWeekMenuCommand with weekMenuId, tenantId
+    - Create ValidateWeekMenuCommandHandler with rule checking
+    - Create SuggestRecipesForSlotCommand with tenantId, day, mealType, weekMenuId
+    - Create SuggestRecipesForSlotCommandHandler with rule-based filtering
+    - _Requirements: Menu rule system_
 
   - [ ]* 4.16 Write property test for AI recipe validation
     - **Property 17: Búsqueda de recetas por ingredientes**
     - **Property 18: Validación de respuesta de IA**
     - **Validates: Requirements 20.4, 20.7, 20.8, 21.18**
+ 
+  - [ ]* 4.18 Write property tests for menu rule validation
+    - **Property 27: Validación de reglas de menú**
+    - **Property 28: Aplicación de reglas de no repetición**
+    - **Property 29: Aplicación de días libres**
+    - **Validates: Menu rule system**
 
 - [ ] 5. Implement Application Layer - External Service Interfaces
   - [ ] 5.1 Define external service interfaces
@@ -282,6 +312,7 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Add unique constraints on slug, email, token
     - Add foreign key constraints with cascade delete where appropriate
     - Add indexes on tenant_id, user_id, and frequently queried fields
+    - Add menu_rules table with id, tenant_id, name, type, is_active, configuration, priority, created_at
     - _Requirements: 6.1, 6.2_
 
   - [ ] 7.3 Create Row Level Security policies SQL script
@@ -294,6 +325,7 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Create RLS policies for notification_configs table (SELECT, INSERT, UPDATE, DELETE)
     - Create RLS policies for Supabase Storage bucket
     - Enable RLS on all tables with tenant_id
+    - Create RLS policies for menu_rules table (SELECT, INSERT, UPDATE, DELETE)
     - _Requirements: 6.1, 6.2, 6.7, 26.1, 26.2, 26.3, 26.4, 26.5, 26.6_
 
   - [ ]* 7.4 Write property test for RLS policies
@@ -351,6 +383,20 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Implement GetByUserAndTenant, GetActiveConfigsForTime, Add, Update, Delete
     - Add tenant_id filtering in all queries
     - _Requirements: 18.1, 18.5, 19.1, 19.5_
+  - [ ] 8.10 Implement MenuRuleRepository with EF Core
+    - Implement GetActiveRulesByTenant, GetById, GetByType, GetByPriorityOrder, Add, Update, Delete
+    - Add tenant_id filtering in all queries
+    - Order by priority ascending in GetActiveRulesByTenant
+    - Include configuration parsing
+    - _Requirements: Menu rule system_
+    
+  - [ ] 8.11 Implement MenuValidationService
+    - Implement ValidateWeekMenuAsync with rule checking
+    - Implement CheckRulesAsync with priority-ordered rule application
+    - Implement SuggestRecipesForSlotAsync with rule-based filtering
+    - Add rule configuration parsing and validation per rule type
+    - Add logic for each MenuRuleType
+    - _Requirements: Menu rule system_
 
 - [ ] 9. Implement Infrastructure Layer - External Services
   - [ ] 9.1 Implement GroqAIService for recipe generation
@@ -562,6 +608,20 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Configure JWT authentication in Swagger UI
     - Add examples for request/response bodies
     - _Requirements: Documentation_
+
+  - [ ] 12.13 Create MenuRulesController
+    - GET /api/{tenant}/menu-rules endpoint with GetMenuRulesQuery
+    - GET /api/{tenant}/menu-rules/{id} endpoint with GetMenuRuleByIdQuery
+    - POST /api/{tenant}/menu-rules endpoint with CreateMenuRuleCommand
+    - PUT /api/{tenant}/menu-rules/{id} endpoint with UpdateMenuRuleCommand
+    - DELETE /api/{tenant}/menu-rules/{id} endpoint with DeleteMenuRuleCommand
+    - PUT /api/{tenant}/menu-rules/{id}/activate endpoint with ActivateMenuRuleCommand
+    - PUT /api/{tenant}/menu-rules/{id}/deactivate endpoint with DeactivateMenuRuleCommand
+    - POST /api/{tenant}/week-menus/{id}/validate endpoint with ValidateWeekMenuCommand
+    - POST /api/{tenant}/week-menus/suggest-recipes endpoint with SuggestRecipesForSlotCommand
+    - Add tenant isolation and role-based authorization
+    - _Requirements: Menu rule system_
+
 
 - [ ] 13. Implement WebAPI Layer - Configuration and Startup
   - [ ] 13.1 Configure dependency injection
@@ -838,7 +898,31 @@ Sistema web multi-tenant para gestión de menús semanales con arquitectura hexa
     - Call create week menu from template API endpoint
     - Redirect to new week menu on success
     - _Requirements: 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7_
-
+ - [ ] 20.7 Create menu rules management page (app/[tenant]/menu-rules/page.tsx)
+    - Fetch menu rules from API
+    - Display list of rules with name, type, active status, priority
+    - Add "Create Rule" button
+    - Add edit, delete, activate/deactivate buttons for each rule
+    - Show rule configuration in readable format
+    - Add drag-and-drop for priority reordering
+    - _Requirements: Menu rule system_
+    
+  - [ ] 20.8 Create menu rule form component (MenuRuleForm)
+    - Create form with name, type selector, priority fields
+    - Dynamic configuration form based on selected rule type
+    - Add form validation with Zod schema
+    - Support create and edit modes
+    - Show examples and help text for each rule type
+    - Preview how rule affects menu planning
+    - _Requirements: Menu rule system_
+    
+  - [ ] 20.9 Integrate menu rule validation in WeekMenuPlanner
+    - Call validate API when assigning recipes
+    - Show violations as warnings/errors
+    - Highlight slots that violate rules
+    - Show recipe suggestions based on active rules
+    - Allow override with confirmation for warnings
+    - _Requirements: Menu rule system_
 - [ ] 21. Implement Frontend - Shopping List Pages
   - [ ] 21.1 Create shopping list page (app/[tenant]/shopping-lists/[weekMenuId]/page.tsx)
     - Fetch shopping list by week menu ID from API

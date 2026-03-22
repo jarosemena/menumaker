@@ -9,3 +9,4 @@ D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\refint\MenuSemanal.Domain.dll
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\MenuSemanal.Domain.pdb
 D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\ref\MenuSemanal.Domain.dll
+D:\users\Jair\Documentos\Proyectos\menumaker\MenuSemanal\backend\src\MenuSemanal.Domain\obj\Debug\net8.0\MenuSemanal.Domain.sourcelink.json

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MenuSemanal.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d3085c603ed00b281047308730e93db479b91c7e")]
 [assembly: System.Reflection.AssemblyProductAttribute("MenuSemanal.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MenuSemanal.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
